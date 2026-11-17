@@ -16,14 +16,13 @@ bird_flight_web/
 └── README.md
 ```
 
-## Optimizaciones (sin reducir entidades)
+## Optimizaciones
 
 - MoveNet **Lightning** + vídeo **640×480** (en PC: Thunder / 1280×720)
-- Pose cada **2 frames**
-- `pixelRatio` máximo **1**
-- `antialias: false`, sin sombras
-- Árboles/nubes como billboards; montañas 3D
-- Fog para recortar detalle lejano
+- Pose desacoplada del render (`poseIntervalMs`)
+- Sin sombras; árboles/nubes como billboards (sprites)
+- Instancing de vegetación; `pixelRatio` máx. 1
+- Solo se dibujan billboards en FOV / distancia
 
 ## Ejecutar (Linux)
 
